@@ -23,6 +23,8 @@ Record decisions in `docs/decisions/NNNN-<slug>.md`.
 - Status: proposed | accepted | superseded by NNNN
 - Date: YYYY-MM-DD
 - Deciders: <who or which role>
+- Value: <the chosen value or rule in one line>
+- Source: <citation> | Rationale: <why this value, for a demo choice>
 
 ## Context
 The forces at play: requirements, constraints, regulation, cost, risk.
@@ -54,6 +56,10 @@ The signal that should reopen this decision.
   lint rule in the same commit, or write `fitness function: pending <reason>` and open a task.
 - Keep the reasoning in the ADR, not in a code comment that no one finds.
 - Decision log in `PROGRESS.md` gets one line linking the ADR.
+- A decision that fixes a parameter carries `Value` plus either `Source` (a citation) or
+  `Rationale` (a demo choice) - the decision-ledger check reads those fields.
+- An open decision is a file in `docs/decisions/open/<n>-<slug>.md`; it blocks the gate until it
+  is answered and moved to `docs/decisions/NNNN-<slug>.md`.
 
 ## References
 
