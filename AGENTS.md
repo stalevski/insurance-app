@@ -148,3 +148,8 @@ running on `localhost:5000`.
 
 CI gates the .NET chain plus `tests/qa` `verify` and `test:api`; UI and a11y run
 non-blocking, so a red UI/a11y job is not by itself a failed change.
+
+## Commit messages
+
+- Never add a `Co-authored-by: Copilot` (or any AI co-author) trailer to a commit message -
+  owner rule (2026-12-20). A global `commit-msg` hook rejects it.

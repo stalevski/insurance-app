@@ -17,3 +17,5 @@ Quick summary (see `AGENTS.md` for full detail):
   `dotnet test` green.
 - Known, intentionally-unfixed issues are catalogued in `docs/project/KNOWN_ISSUES.md`.
 - Multi-device work: read and update `PROGRESS.md`.
+
+Never add a `Co-authored-by: Copilot` trailer to a commit message (owner rule; a commit-msg hook rejects it).
