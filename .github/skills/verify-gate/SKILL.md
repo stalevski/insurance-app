@@ -12,6 +12,13 @@ description: Use before claiming any change is done. Explains exactly what the v
 `lint → format:check → typecheck → test:unit → check:assertions` (plus
 `check:customizations` once customizations exist). CI runs the same sequence.
 
+## Phase gate
+
+Some repositories add a phase gate on top of `verify` (`npm run gate`). When one exists, run it
+at a phase exit and before a merge: it adds what a single change does not need on every turn
+(integration, property and concurrency tiers, spec coverage, spec ids, the open-decision check)
+and writes its own report. `npm run verify` stays the minimum for every change.
+
 ## What verify does not cover
 
 - End-to-end browser flows (`npm run test:e2e`) — run for routes, UI or auth changes.
@@ -31,6 +38,7 @@ description: Use before claiming any change is done. Explains exactly what the v
 
 - [ ] Targeted tests green
 - [ ] `npm run verify` exit 0
+- [ ] Phase gate (`npm run gate`) run at a phase exit, when the repo has one
 - [ ] e2e/a11y/build run when relevant
 - [ ] Docs updated in the same change
 - [ ] Report shows the command output
